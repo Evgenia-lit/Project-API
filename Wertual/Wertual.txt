@@ -1,0 +1,16 @@
+174  cat Wertual.txt
+  175  touch Wert.txt
+  176  nano Wert.txt
+  177  cat Wert.txt
+  178  mv Wert.txt NewWert.txt
+  179  ls -la
+  180  rm NewWert.txt
+  181  ls -la
+  182  cd..
+  183  cd ..
+  184  ls -la
+  185  cat README.md
+  186  cd images
+  187  ls -la
+  188  cat orange_1KeQpy7eHqi0SFmc.jpg
+я молодец)
